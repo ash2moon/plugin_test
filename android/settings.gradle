@@ -1,0 +1,3 @@
+rootProject.name = 'plugin_test'
+
+include ':my_plugin_sdk'
